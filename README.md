@@ -7,9 +7,9 @@ Personal portfolio of Mathu, a software engineer in Montréal: a single-file 3D 
 ## What it is
 
 - One static `index.html`: no framework, no build step.
-- [three.js](https://threejs.org/) **r147 (0.147.0)**, loaded from jsDelivr and pinned on purpose: the site uses the `examples/js` post-processing scripts (`EffectComposer`, `UnrealBloomPass`, …), which later releases removed.
-- Particle background that morphs between sections, wireframe objects on each project card, custom cursor, magnetic buttons, typed terminal line, and a project dialog.
-- Respects `prefers-reduced-motion`: animations are replaced with static fallbacks.
+- [three.js](https://threejs.org/) **r147 (0.147.0)**, loaded from jsDelivr and pinned on purpose: the site uses the `examples/js` scripts (`RoomEnvironment`), which later releases removed.
+- A fixed WebGL scene of frosted, iridescent glass shapes and pastel orbs that rearrange as you scroll, a glass object on each project card, custom cursor, magnetic buttons and a project dialog.
+- Respects `prefers-reduced-motion`: animations are replaced with a static scene.
 
 ## Run locally
 
