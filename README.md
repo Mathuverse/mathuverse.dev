@@ -22,7 +22,7 @@ python3 -m http.server 8080
 
 ## Deploy
 
-Hosted on Vercel (Hobby plan) as a static site. `vercel.json` turns off framework detection and the build step and adds a few security headers. Every push to `main` deploys to production; other branches get preview URLs.
+Hosted on Vercel (Hobby plan) as a static site, through Vercel's GitHub integration. `vercel.json` turns off framework detection and the build step and adds a few security headers. Every push to `main` deploys to production; other branches and pull requests get preview URLs.
 
 DNS for `mathuverse.dev` is on Cloudflare. The apex and `www` point to Vercel as **DNS only** records. Every other subdomain (`*.mathuverse.dev`) goes through a Cloudflare Tunnel to the self-hosted demo server.
 
